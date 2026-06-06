@@ -8,11 +8,12 @@ third_party {
     type: HOMEPAGE
     value: "https://github.com/evansiroky/timezone-boundary-builder"
   }
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "https://github.com/evansiroky/timezone-boundary-builder.git"
+    version: "47ac83af2cb7c2afddc3added77c67311f65ff63"
+    closest_version: "2019b"
   }
-  version: "2019b"
   last_upgrade_date { year: 2020 month: 1 day: 14 }
   license_type: NOTICE
 }
